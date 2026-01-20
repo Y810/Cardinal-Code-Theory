@@ -1,0 +1,6 @@
+name = "CCPaper"
+version = "1.0.0"
+defaultTargets = ["CCPaper"]
+
+[[lean_lib]]
+name = "CCPaper"
